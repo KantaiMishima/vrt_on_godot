@@ -8,3 +8,9 @@ dist.zip
 
 # OS generated files
 .DS_Store
+
+# node_modules
+node_modules/
+
+# env secrets
+.env*
