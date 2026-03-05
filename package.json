@@ -12,6 +12,9 @@
   },
   "author": "",
   "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  },
   "bugs": {
     "url": "https://github.com/KantaiMishima/vrt_on_godot/issues"
   },
